@@ -1,4 +1,4 @@
-Root Issue: [#1](../issues/1)
+Implementation: [#1](../issues/1)
 
 ## Summary
 
