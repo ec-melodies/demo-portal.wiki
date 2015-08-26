@@ -1,4 +1,4 @@
-Issue: [#1](../issues/1)
+Associated Issue: [#1](../issues/1)
 
 ## Summary
 
