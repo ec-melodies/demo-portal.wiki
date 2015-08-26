@@ -1,4 +1,4 @@
-Issue: 
+Issue: [#1](../issues/1)
 
 ## Summary
 
