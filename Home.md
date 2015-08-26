@@ -1,2 +1,1 @@
-## Use Cases
-
+This wiki documents all the use cases of the technology demonstrator portal. The progress on implementing them is tracked via the issues.
