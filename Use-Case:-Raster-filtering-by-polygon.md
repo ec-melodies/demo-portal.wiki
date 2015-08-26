@@ -4,5 +4,3 @@ Issue: [#1](../issues/1)
 
 
 ## Detailed Description
-
-
