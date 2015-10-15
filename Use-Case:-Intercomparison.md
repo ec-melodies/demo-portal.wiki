@@ -5,7 +5,7 @@ Implementation: [#4](../issues/4)
 ## Summary
 It is quite common for scientists to wish to compare multiple datasets that measure related quantities. There is a huge variety of methods for doing this, but a great deal of value can be gained from implementing a few simple cases. These include comparing grids with other grids, and comparing grids with profiles, timeseries etc.
 
-Use cases include comparing EN3 hydrographic or soil moisture profiles with model data, highlighting areas of greatest discrepancy.
+Use cases include comparing EN3 hydrographic or CEH soil moisture profiles with model data, highlighting areas of greatest discrepancy.
 
 ## Detailed Description
 The general pattern for an intercomparison task would look like this:
