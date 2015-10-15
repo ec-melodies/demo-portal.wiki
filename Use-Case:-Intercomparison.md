@@ -5,7 +5,7 @@ Implementation: [#4](../issues/4)
 ## Summary
 It is quite common for scientists to wish to compare multiple datasets that measure related quantities. There is a huge variety of methods for doing this, but a great deal of value can be gained from implementing a few simple cases. These include comparing grids with other grids, and comparing grids with profiles, timeseries etc.
 
-Use cases include comparing EN3 hydrographic profiles with model data, highlighting areas of greatest discrepancy.
+Use cases include comparing EN3 hydrographic or soil moisture profiles with model data, highlighting areas of greatest discrepancy.
 
 ## Detailed Description
 The general pattern for an intercomparison task would look like this:
@@ -29,7 +29,7 @@ I envisage that the system would suggest appropriate algorithms/statistics based
 An example of comparing EN3 data with model data can be found in the "OceanDIVA" application. Unfortunately the demo for this is no longer live but there's a slide in [this presentation](http://www.jasmin.ac.uk/static/media/uploads/jasmin-forum-2012/J_Blower_visualization.pdf) and a more detailed description in [this paper](http://centaur.reading.ac.uk/1613/). (We would not need to implement all the functionality of OceanDIVA in MELODIES!)
 
 ## Scope
-We will restrict this use case for now to the third example above, since this is relevant to multiple partners. In particular, hydrographic profiles shall be compared to a model grid. This means there is a 4D model grid (lon-lat-depth-time) and a collection of vertical profiles where each profile has a fixed time and location, and varies over depth.
+We will restrict this use case for now to the third example above, since this is relevant to multiple partners. In particular, soil moisture profiles shall be compared to a model grid. This means there is a 4D model grid (lon-lat-depth-time) and a collection of vertical profiles where each profile has a fixed time and location, and varies over depth.
 
 There should be a time slider which controls the model time step. Any profiles within a certain range around this time step should be displayed as coloured points. The model may be displayed if there is a slider for the depth. The point colour should either represent the measured value (if a depth is selected), or indicate the RMS error for the whole depth range compared to a "virtual profile" extracted at that location from the model grid. Clicking on a profile point should display a plot of the "virtual profile" plus the in-situ profile, together with more detailed RMS statistics.
 
