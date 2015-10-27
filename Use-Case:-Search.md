@@ -7,3 +7,12 @@ Most of the search functionality will be handled by our [CKAN instance](http://c
 ## Detailed Description
 
 TBD
+
+## Scope
+
+### In scope
+- parent-child relationships
+- harvesting of observedProperty 
+
+### Out of scope
+By using the ckanext-dcat extension, CKAN can already expose the full catalog as DCAT catalog under the root URL via content negotiation. No server-side filtering (except paging) is possible. However, adapting the central CKAN API to return DCAT may be more complex and shall be out-of-scope for the demo portal since we have a low number of datasets and can load the full DCAT catalog within the demo portal (followed by client-side filtering).
