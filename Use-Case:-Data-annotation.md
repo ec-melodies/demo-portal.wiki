@@ -26,6 +26,7 @@ Much of the technology to enable this was created in the [CHARMe project](http:/
 
  1. Users need to create accounts on CHARMe before they can generate annotations
  2. The ability to use geospatially-linked annotations is not fully functional in the current CHARMe system. We may have to enhance the CHARMe server through the use of a geospatial triplestore like Strabon.
+ 3. The NASA [EONet system](http://eonet.sci.gsfc.nasa.gov/) could be useful here, to provide a database of natural events. Can we use this?
 
 ## What's the "Linked Data" story?
 
