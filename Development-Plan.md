@@ -13,5 +13,5 @@ Tentative plan is to implement early versions of these and send a YouTube video 
 (In roughly descending order of priority)
  * Integrate [Intercomparison Use Case](./Use-Case:-Intercomparison), perhaps focusing on comparing gridded soil moisture values with in situ observations (from WP3).
  * [Raster filtering by polygon](./Use-Case:-Raster-filtering-by-polygon)
- * [Uncertainty Visualization](Use-Case:-Uncertainty-Visualization)
- * [Provenance and Data Quality](Use-Case:-Show-provenance-&-data-quality)
+ * [Uncertainty Visualization](./Use-Case:-Uncertainty-Visualization)
+ * [Provenance and Data Quality](./Use-Case:-Show-provenance-&-data-quality)
