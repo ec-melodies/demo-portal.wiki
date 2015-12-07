@@ -4,8 +4,8 @@ This page is a very high-level plan for development of the MELODIES demo portal,
 
 ## By the end of December 2015
  * Update existing portal to use the latest [CoverageJSON specification](https://github.com/neothemachine/coveragejson/blob/master/spec.md).
- * Integrate [CHARMe-powered data annotation](./Use-Case:-Data-annotation) (in a simple way).
  * Integrate [Land Cover Reclassification Use Case](./Use-Case:-Land-cover-reclassification).
+ * Integrate [CHARMe-powered data annotation](./Use-Case:-Data-annotation) (in a simple way). Actually it seems that this will not be possible on this timescale due to integration issues.
 
 Tentative plan is to implement early versions of these and send a YouTube video around the MELODIES consortium in the week of 14th December.
 
