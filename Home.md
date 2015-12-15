@@ -1,1 +1,1 @@
-This wiki documents all the use cases of the technology demonstrator portal. The progress on implementing them is tracked via the issues.
+This wiki documents all the use cases of the technology demonstrator portal. The progress on implementing them is tracked via the issues. See also the [development plan](./Development-Plan) for an overview of when certain features will be implemented.
