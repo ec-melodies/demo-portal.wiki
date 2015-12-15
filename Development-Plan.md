@@ -5,6 +5,7 @@ This page is a very high-level plan for development of the MELODIES demo portal,
 ## By the end of December 2015
  * Update existing portal to use the latest [CoverageJSON specification](https://github.com/reading-escience-centre/coveragejson/blob/master/spec.md).
  * Integrate [Land Cover Reclassification Use Case](./Use-Case:-Land-cover-reclassification).
+
 Tentative plan is to implement early versions of these and send a YouTube video around the MELODIES consortium in the week of 14th December.
 
 ## From January 2016
