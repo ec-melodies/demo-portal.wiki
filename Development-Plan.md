@@ -8,10 +8,13 @@ This page is a very high-level plan for development of the MELODIES demo portal,
 
 Tentative plan is to implement early versions of these and send a YouTube video around the MELODIES consortium in the week of 14th December.
 
-## From January 2016
+## By 10th February 2016 (date of workshop with Land Cover user group)
+ *  [Raster filtering by polygon](./Use-Case:-Raster-filtering-by-polygon)
+ * Showing land cover statistics in a given area (may be related to "raster filtering by polygon", needs analysis)
+
+## Others, from January 2016
 (In roughly descending order of priority)
  * Integrate [CHARMe-powered data annotation](./Use-Case:-Data-annotation) (in a simple way). (Currently held up due to technical issues.)
  * Integrate [Intercomparison Use Case](./Use-Case:-Intercomparison), perhaps focusing on comparing gridded soil moisture values with in situ observations (from WP3).
- * [Raster filtering by polygon](./Use-Case:-Raster-filtering-by-polygon)
  * [Uncertainty Visualization](./Use-Case:-Uncertainty-Visualization)
  * [Provenance and Data Quality](./Use-Case:-Show-provenance-&-data-quality)
